@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f5">
+  <title>Um presente para ti ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="intro" id="inicio">
+      <div class="intro-glow"></div>
+      <p class="eyebrow">UMA SURPRESA DE NATAL</p>
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir o presente">
+          <div class="letter">
+            <span class="letter-heart">♥</span>
+            <span>Para alguém muito especial</span>
+          </div>
+          <div class="flap"></div>
+          <div class="envelope-front">
+            <span class="seal">♥</span>
+            <span class="envelope-label">Com carinho</span>
+          </div>
+        </div>
+      </div>
+      <h1>Um presente<br><em>feito com carinho</em></h1>
+      <p class="intro-copy">Há coisas que merecem ser abertas devagar…</p>
+      <button class="primary-btn" id="openGift">Clique para abrir o presente <span>♡</span></button>
+      <p class="tiny-note">Uma pequena surpresa para este Natal</p>
+    </section>
+
+    <div id="giftContent" class="hidden">
+      <section class="hero section-pad">
+        <div class="section-kicker">A NOSSA HISTÓRIA</div>
+        <h2>Juntos desde <span>16.11.2026</span></h2>
+        <div class="main-photo-frame tilt-card">
+          <div class="photo-shine"></div>
+          <img src="assets/capa.jpg" alt="A nossa fotografia" class="main-photo">
+          <div class="photo-caption">um registo, tantas memórias <span>♥</span></div>
+        </div>
+
+        <div class="music-card">
+          <div class="music-cover">
+            <img src="assets/capa.jpg" alt="Capa da nossa música">
+            <span class="cover-heart">♥</span>
+          </div>
+          <div class="music-info">
+            <span class="music-label">A NOSSA MÚSICA</span>
+            <strong>Uma canção, mil sentimentos</strong>
+            <small id="musicStatus">Carrega para ouvir a nossa música</small>
+          </div>
+          <button class="play-btn" id="musicToggle" aria-label="Tocar música">▶</button>
+          <audio id="ourSong" src="assets/nossa-musica.mp3" preload="none" loop></audio>
+        </div>
+        <p class="music-hint">A música continua enquanto passeias por esta página. Podes pausá-la quando quiseres.</p>
+      </section>
+
+      <section class="counter-section section-pad reveal">
+        <div class="section-kicker">CADA DIA CONTA</div>
+        <h2>O tempo desde que<br><em>começou o nosso nós</em></h2>
+        <p class="muted">Desde 16 de novembro de 2026, contando também o primeiro dia.</p>
+        <div class="counter-card">
+          <div class="days-number"><span id="days">39</span><small>dias</small></div>
+          <div class="time-grid">
+            <div><strong id="hours">00</strong><span>horas</span></div>
+            <div><strong id="minutes">00</strong><span>minutos</span></div>
+            <div><strong id="seconds">00</strong><span>segundos</span></div>
+          </div>
+          <div class="counter-heart">♡</div>
+        </div>
+        <p class="counter-foot">E que venham muitos outros capítulos. ❤️</p>
+      </section>
+
+      <section class="letter-section section-pad reveal">
+        <div class="letter-card">
+          <span class="big-quote">“</span>
+          <p class="section-kicker">UM BOCADINHO DO QUE SINTO POR TI, MEU AMOR</p>
+          <h2>Se as palavras<br><em>conseguissem explicar…</em></h2>
+          <p class="love-text">Euteamo de um jeito que não cabe em palavras, mas mesmo assim eu tento. Te amo nos detalhes, nas pequenas coisas, no jeito que você fala, no jeito que sorri, no jeito que faz meus dias ficarem mais leves.</p>
+          <p class="love-text">Com você, tudo faz mais sentido. O tempo passa diferente, os problemas parecem menores e a vida fica mais bonita. ❤️</p>
+          <div class="signature-heart">com carinho, sempre ♥</div>
+        </div>
+      </section>
+
+      <section class="memories-section section-pad reveal">
+        <div class="section-kicker">PEQUENOS TESOUROS</div>
+        <h2>Nossos <em>momentos</em></h2>
+        <p class="muted">Cada fotografia guarda um pedacinho da nossa história.</p>
+        <div class="memory-card tilt-card" id="memoryCard">
+          <div class="memory-image-wrap">
+            <img id="memoryImage" src="assets/momento-1.jpg" alt="Uma das nossas memórias">
+            <span class="memory-index" id="memoryIndex">01 / 06</span>
+          </div>
+          <div class="memory-copy">
+            <span class="memory-label">MEMÓRIA ESPECIAL</span>
+            <h3 id="memoryTitle">Memórias que guardamos no coração</h3>
+            <p id="memoryText">Há momentos simples que ficam connosco muito depois de acontecerem.</p>
+          </div>
+        </div>
+        <div class="gallery-controls">
+          <button class="round-btn" id="prevPhoto" aria-label="Fotografia anterior">←</button>
+          <div class="dots" id="galleryDots"></div>
+          <button class="round-btn" id="nextPhoto" aria-label="Próxima fotografia">→</button>
+        </div>
+        <p class="swipe-hint">Também podes usar as setas para descobrir as fotografias.</p>
+      </section>
+
+      <section class="choose-section section-pad reveal">
+        <div class="choose-heart">♥</div>
+        <p class="section-kicker">E SE EU PUDESSE ESCOLHER OUTRA VEZ…</p>
+        <h2>Escolheria<br><em>conhecer-te.</em> ❤️</h2>
+        <p>Entre tantos caminhos e tantas possibilidades, há encontros que tornam tudo mais bonito.</p>
+      </section>
+
+      <section class="final-section section-pad reveal">
+        <div class="final-photo-wrap">
+          <img src="assets/capa.jpg" alt="Uma fotografia nossa">
+          <span class="final-photo-heart">♥</span>
+        </div>
+        <div class="final-card">
+          <p class="section-kicker">UMA ÚLTIMA COISA…</p>
+          <h2>Que a nossa história<br><em>continue a florescer.</em></h2>
+          <p>Quero que nunca te esqueças do quanto és especial. Obrigado por cada sorriso, cada conversa, cada momento e por fazeres parte da minha vida. Ainda temos tantas páginas para escrever, tantas memórias para criar e tantos motivos para sorrir juntos.</p>
+          <p>Que a nossa história continue a ser feita de carinho, respeito, paciência e amor. Não preciso de momentos perfeitos; quero apenas momentos verdadeiros contigo.</p>
+          <div class="final-sign">Com carinho, para ti de <strong>Maclaro.</strong> ❤️</div>
+        </div>
+        <p class="christmas-wish">Feliz Natal, meu amor. Que nunca nos faltem motivos para sorrir. 🎄</p>
+        <div class="end-hearts">♡　♥　♡</div>
+      </section>
+    </div>
+  </main>
+  <footer>Feito com carinho · 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
